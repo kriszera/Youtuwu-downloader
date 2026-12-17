@@ -22,7 +22,7 @@ yt-dlp -f "bv*+ba/b" --merge-output-format mp4 -o "%%(title)s [%%(id)s].%%(ext)s
 
 echo.
 if errorlevel 1 (
-    echo Halgo no ha salido bien D:.
+    echo Algo no ha salido bien D:.
 ) else (
     echo Descarga completada :D.
 )
